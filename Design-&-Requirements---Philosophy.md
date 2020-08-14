@@ -25,4 +25,6 @@ Every decent piece of software starts with an idea (not a story, an idea.)  The 
 
 Now that the basic "broad stroke" requirements are expressed, they can be expanded into detailed requirements, then added to the Kanban cards in the project area.
 
-## 
+## Track "Learnings" and "Gotchas"
+
+As a value add to the project, a notes file of learnings and gotchas is included. I guarantee some of them will be stupid or obvious to "real programmers" in whatever language, but this is a learning project for me, so deal with it.
