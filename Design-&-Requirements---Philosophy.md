@@ -12,7 +12,7 @@ I'm not a CS major that plays with newfangled "processes" and development religi
 
 Every decent piece of software starts with an idea (not a story, an idea.)  The idea for this project is:
 
-    Develop a lightweight, minimally featured blogging software that can be installed with or without root, programmed in a modern scripting language.
+> Develop a lightweight, minimally featured blogging software that can be installed with or without root, programmed in a modern scripting language.
 
 ## Glean/Derive Basic Questions/Requirements
 
