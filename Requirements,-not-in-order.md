@@ -1,12 +1,18 @@
-  * Footnotes
-  * Entry add
-  * Entry edit
-  * Entry delete
-  * Comments? Moderated by default.
-  * Commenting on/off
-  * Commenting auto off after X time
-  * Tags
-  * Tag lookup
-  * RSS feed
-  * Sidebar??
-  * CSS themes?
+  * Author sign in (0)
+  * Author/Admin password reset/randomize
+  * Footnotes (1)
+  * Entry add (0)
+  * Entry edit (0)
+  * Entry delete (0)
+  * Comments? Moderated by default. (1)
+  * Commenting on/off (1)
+  * Commenting auto off after X time (2)
+  * Tags (2)
+  * Tag lookup (2)
+  * RSS feed (1)
+  * Sidebar?? (2)
+  * CSS themes? (3)
+  * Multiple authors (2)
+  * Comment captcha? (2)
+  * URL jail/strip for comments (1)
+  * Comment sanitizeencode for DB safety
